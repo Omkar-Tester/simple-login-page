@@ -21,7 +21,7 @@ function Index() {
     <main className="flex min-h-screen items-center justify-center bg-muted/40 px-4 py-10">
       <section className="w-full max-w-sm rounded-xl border border-border bg-card p-7 shadow-sm sm:p-8">
         <div className="mb-7 space-y-2">
-          <h1 className="text-2xl font-semibold tracking-tight text-foreground">Welcome back</h1>
+          <h1 className="text-2xl font-semibold tracking-tight text-foreground">WELCOME BACK</h1>
           <p className="text-sm text-muted-foreground">Sign in to your account to continue.</p>
         </div>
 
